@@ -1,0 +1,41 @@
+git init
+git add .
+git commit -m "Initial commit - Room Essentials site"
+git branch -M main
+git remote add origin https://github.com/samuelrobertson5217/room-essentials-site.git
+git push -u origin main
+{
+  "name": "room-essentials-site",
+  "version": "1.0.0",
+  "private": true,
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "@/components/ui/card": "*",
+    "@/components/ui/input": "*"
+  },
+  "scripts": {
+    "start": "react-scripts start",
+    "build": "react-scripts build",
+    "test": "react-scripts test",
+    "eject": "react-scripts eject"
+  }
+}
+
+/*
+Deployment Instructions:
+
+1. Push this project to a GitHub repository.
+2. Go to https://vercel.com/ and log in.
+3. Click 'New Project' -> 'Import Git Repository' -> select your repo.
+4. Make sure Framework Preset is set to React, Build Command is 'npm run build', and Output Directory is 'build'.
+5. Click Deploy.
+6. Once deployed, Vercel gives you a live URL. Optionally, add a custom domain.
+7. Your site will be live with working affiliate links and blog links.
+*/
+
+/*
+Website Description (300 words):
+
+Welcome to our Budget-Friendly Room Essentials site, your ultimate online destination for affordable and stylish products designed to transform any living space into a cozy, organized, and functional environment. Whether you’re a student living in a dorm, someone settling into a new apartment, or simply looking to refresh your room with trendy yet practical items, this website provides everything you need to enhance your space without breaking the bank. Our carefully curated selection features ten of the most popular room essentials, including LED strip lights for customizable ambiance, sunset lamp projectors that bring aesthetic warmth, compact desk lamps to brighten your study area, collapsible laundry baskets to save space, and versatile bedside caddies to keep your essentials organized and within reach. Each product is linked to a trusted affiliate source, ensuring that you can shop with confidence and convenience. In addition to our product offerings, we provide informative blog posts that guide you through room organization, highlight trending TikTok-inspired room décor ideas, and showcase top budget-friendly must-haves under $50. Our platform is designed with user experience in mind, featuring intuitive search functionality that allows you to quickly find products based on your specific needs, and a clean, responsive interface that adapts seamlessly to desktops, tablets, and mobile devices. Beyond being a simple shopping guide, our website serves as a source of inspiration for anyone looking to personalize their living space while keeping cost and practicality in mind. Whether you are upgrading your study area, bedroom, or small apartment, our Budget-Friendly Room Essentials site combines functionality, style, and affordability, making it easier than ever to create a space that reflects your personality and meets your everyday needs. Explore, discover, and enjoy the convenience of curated, stylish products that enhance the comfort and aesthetic appeal of your room.
+*/
